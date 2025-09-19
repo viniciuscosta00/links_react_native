@@ -1,0 +1,58 @@
+1 IMPORTAÇÕES FLEXÍVEIS
+."@/*"["./src./*"]
+Posso usar essa path para facilitar as
+minhas importações, quando uso "@/*" a IDE
+mostra todas as pastas salvas na "src"
+EX:
+import { colors } from "@/styles/colors"
+
+2. DEFININDO A COR DE FUNDO
+Posso utilizar uma const backgroundColor = [ATALHO DA COR OU A COR]
+sendo o nome da propriedade igual o nome da constante para facilitar
+a atribuição do ´backgroundColor´
+EX:
+export default function Layout(){
+
+    const backgroundColor = colors.gray[950]
+    return (<Stack 
+    screenOptions={{
+        headerShown: false,
+        contentStyle: { backgroundColor }
+
+3. ADICIONANDO EFEITO VISUAL DE OPACIDADE
+Posso utulizar a bibliteca <TouchableOpacity> para
+adicionar opacidade nos botões.
+EX: 
+    <TouchableOpacity activeOpacity={0.3}>
+    </TouchableOpacity
+
+4. CRIANDO COMPONENTES
+Posso criar Componentes cirando uma pasta "components"
+dentro de "app" com arquivos index.tsx e intes.tsx para
+estruturação e estilização.
+Não posso exporta ele como function usando "default"
+EX: 
+export function Category()
+
+5. SIMPLIFICANDO PROPRIEDADE USANDO TYPESCRIPT
+Usando:
+    type Props = {
+        name: string
+        icon: keyof typeof MaterialIcons.glyphMap
+    }
+Eu consigo direcionar a propriedade para simplificar ela
+usando:
+    export function Category({name, icon}: Props) {
+E assim poder usar apenas "name" e "icon" para atribuição
+EX: 
+export function Category({name, icon}: Props) {
+        return (
+            <Pressable style={styles.container}>
+                <MaterialIcons name={icon} size={16} color={colors.gray[400]} />
+                <Text style={styles.name}>{name}</Text>
+            </Pressable>
+
+
+
+
+
