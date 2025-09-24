@@ -19,6 +19,7 @@ import { useState } from "react"
 import { styles } from "./styles"
 
 
+
 export default function Index(){
     const [category, setCategory] = useState(categories[0].name)
     return (
